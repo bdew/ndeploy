@@ -5,9 +5,9 @@ edition = "2024"
 build = "build.rs"
 
 [dependencies]
-anyhow = "1.0.104"
-clap = { version = "4.6.7", features = ["derive"] }
-clap_complete = "4.6.11"
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+clap_complete = "4.6.12"
 colored = "3.1"
 futures = "0.3.34"
 serde = { version = "1.0.229", features = ["derive"] }
@@ -16,5 +16,5 @@ tokio = { version = "1.54.1", features = ["macros", "rt", "process", "io-util", 
 
 
 [build-dependencies]
-clap = { version = "4.6.7", features = ["derive"] }
-clap_complete = "4.6.11"
+clap = { version = "4.6.10", features = ["derive"] }
+clap_complete = "4.6.12"
